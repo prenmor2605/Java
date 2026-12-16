@@ -32,14 +32,6 @@ Aquí se irán añadiendo los ejercicios realizados en clase.
 
 </details>
 
-## 🧠 Prácticas
-
-<details>
-<summary><b>📁 Mostrar prácticas</b></summary>
-
-Espacio reservado para las prácticas y proyectos de programación.
-
-</details>
 
 ## 🛠️ Tecnologías
 
