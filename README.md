@@ -1,6 +1,6 @@
  
 <div align="center">
-<img src="img/Java%20futurista_desarrolla%2C%20aprende%20y%20construye.png" width="100%" alt="Java 1DAM - Desarrolla, aprende y construye">
+<img src="img/Java futurista_ desarrolla, aprende y construye.png" width="100%" alt="Java 1DAM - Desarrolla, aprende y construye">
 # ☕ JAVA · 1DAM
 
 ### 💻 Mi espacio de aprendizaje y programación
