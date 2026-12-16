@@ -1,7 +1,6 @@
  
 <div align="center">
 <img src="img/Java futurista_ desarrolla, aprende y construye.png" width="100%" alt="Java 1DAM - Desarrolla, aprende y construye">
-# ☕ JAVA · 1DAM
 
 ### 💻 Mi espacio de aprendizaje y programación
 
@@ -12,21 +11,6 @@ Aquí encontrarás mis ejercicios, prácticas y proyectos realizados durante el 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![1DAM](https://img.shields.io/badge/Curso-1DAM-7C3AED?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Estado-En%20desarrollo-22C55E?style=for-the-badge)
-
-</div>
-
----
-
-## 🚀 Navegación rápida
-
-<div align="center">
-
-| 📚 Apartado | 🔗 Acceso |
-|:---:|:---:|
-| ☕ Ejercicios Java | [Explorar](#-ejercicios-java) |
-| 🧠 Prácticas | [Explorar](#-prácticas) |
-| 🛠️ Tecnologías | [Ver tecnologías](#️-tecnologías) |
-| 📖 Sobre el proyecto | [Conocer más](#-sobre-el-proyecto) |
 
 </div>
 
